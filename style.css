@@ -1,0 +1,56 @@
+﻿body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #e0eafc;
+}
+body.cold{
+    background-color: #bae6fd;
+}
+body.veryCold{
+    background-color: #7dd3fc;
+}
+body.warm {
+    background-color: #fef9c3;
+}
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    width: 100%;
+    max-width: 400px;
+    margin-top: 100px;
+}
+.extra-block {
+    position: absolute;
+    top: 35px;
+    right: 90px;
+    margin: 0;
+    text-align: center;
+}
+span {
+    font-weight: 700;
+
+}
+.Button {
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background-color: #3b82f6;
+    padding: 12px;
+    color: white;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+.Button:hover {
+    background-color: #2563eb;
+}
+.Input {
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+}

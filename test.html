@@ -1,0 +1,37 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Temperature-Checker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<h1 class="Temperature">Temperature</h1>
+<div class="extra-block">
+<h2>Дополнительная информация:</h2>
+    <p class="apparent_temperature">Ощущаемая Температура: <span class="apparent_temperature-value"></span></p>
+    <p class="cloud-cover">Облачность: <span class="cloud-cover-value"></span></p>
+</div>
+<form>
+    <input type="text" class="Input">
+    <button type="submit" class="Button">Enter</button>
+</form>
+<div class="cards">
+    <p class="temp">Температура: <span class="temp-value"></span></p>
+    <p class="wind">Ветер: <span class="wind-value"></span> </p>
+    <p class="humidity">Влажность: <span class="humidity-value"></span> </p>
+    <p class="pressure">Давление: <span class="pressure-value"></span> </p>
+</div>
+
+
+<script src="index.js"></script>
+</body>
+</html>
